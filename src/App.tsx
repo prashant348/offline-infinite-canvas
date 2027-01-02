@@ -14,8 +14,8 @@ function App() {
 
   return (
     <main className="container">
-      <h1>Welcome to Tauri + React</h1>
-
+      <h1 className="text-3xl text-amber-600">Welcome to Tauri + React</h1>
+      <p className="text-xl text-blue-600">TailwindCSS V4 Working successfully</p>
       <div className="row">
         <a href="https://vite.dev" target="_blank">
           <img src="/vite.svg" className="logo vite" alt="Vite logo" />
